@@ -30,6 +30,7 @@
           if (!isPaused) everPlayed = true;
           if (everPlayed) ensureControl();
           updateControl();
+          measure(e.data);
         });
       }
     );
@@ -62,5 +63,67 @@
       ? '<span class="mt-ico" aria-hidden="true">▶</span> Play'
       : '<span class="mt-ico" aria-hidden="true">❚❚</span> Pause';
     btn.setAttribute("aria-label", isPaused ? "Play All Kind" : "Pause All Kind");
+  }
+
+  /* ==========================================================================
+     MEASUREMENT — diagnostic only, deliberately NOT the campaign KPI.
+
+     Two things make this embed unfit for "cost per 30-second listener":
+
+       1. This script starts playback itself on the visitor's first gesture.
+          Nothing here can tell that apart from the visitor pressing play
+          inside Spotify's iframe, because clicks inside a cross-origin frame
+          are invisible to us. So a "play" here is not evidence of intent.
+       2. A visitor who is not signed in to Spotify hears a 30-second preview,
+          not the track. "Listened 30s" and "finished it" become the same
+          event for them and different events for everyone else.
+
+     Every event below is therefore prefixed embed_ and must never be summed
+     with the song_play / listen_30s numbers coming from the native player on
+     /allkind/. Send paid traffic to /allkind/.
+     ========================================================================== */
+
+  var TITLE = el.getAttribute("data-song-title") || "All Kind";
+  var SONG_ID = el.getAttribute("data-song-id") || "all-kind";
+  var heard = 0;          /* seconds of preview/track actually played */
+  var lastPos = 0;
+  var sentStart = false;
+  var sent30 = false;
+
+  function measure(data) {
+    if (!window.foTrack || !data) return;
+
+    var pos = (data.position || 0) / 1000;
+    var dur = (data.duration || 0) / 1000;
+
+    if (!data.isPaused) {
+      var delta = pos - lastPos;
+      /* playback_update arrives roughly every second; anything bigger is a
+         seek or a stall, not audio anyone heard. */
+      if (delta > 0 && delta <= 2) heard += delta;
+    }
+    lastPos = pos;
+
+    var params = {
+      song_id          : SONG_ID,
+      song_title       : TITLE,
+      listen_seconds   : Math.round(heard),
+      playback_seconds : Math.round(pos),
+      duration_seconds : Math.round(dur),
+      player           : "spotify_embed",
+      started_by       : started ? "site_autostart" : "visitor",
+      kpi_eligible     : false
+    };
+
+    if (!sentStart && !data.isPaused) {
+      sentStart = true;
+      /* Named song_autoplay when this script started it, so it can never be
+         confused with a deliberate play in any report. */
+      window.foTrack(started ? "song_autoplay" : "embed_playback_start", params);
+    }
+    if (!sent30 && heard >= 30) {
+      sent30 = true;
+      window.foTrack("embed_listen_30s", params);
+    }
   }
 })();

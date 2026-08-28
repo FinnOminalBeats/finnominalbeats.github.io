@@ -1,0 +1,79 @@
+{
+  "_comment": [
+    "THE RELEASE REGISTRY. Newest first — order in this list is the only thing",
+    "that decides what /latest/ serves.",
+    "",
+    "To add a release: put one block at the TOP of `releases`, then run",
+    "  python build-release-pages.py",
+    "from this folder. It encodes the audio from Masters_Delivery, makes the",
+    "cover derivatives, and writes /latest/ and /listen/<slug>/. Commit and push.",
+    "",
+    "Fields: `master` is a filename inside",
+    "03_MUSIC/FLS_Sessions/Exported/Singles/Masters_Delivery/.",
+    "`cover` is a filename inside assets/. `duration` is seconds — the builder",
+    "checks it against the real audio and complains if it is wrong.",
+    "Any link may be omitted; the button is simply not rendered.",
+    "`editorial` links to a story/lyrics page if one exists."
+  ],
+
+  "artist": "Finn Ominal",
+  "handle": "FinnOminalBeats",
+  "site": "https://finnominal.net",
+
+  "releases": [
+    {
+      "slug": "two-sumn",
+      "title": "Two Sumn",
+      "released": "2026-08-28",
+      "duration": 214,
+      "master": "Two Sumn.wav",
+      "cover": "twosumn-cover-1200.jpg",
+      "genre": "Dancehall",
+      "explicit": true,
+      "blurb": "Dancehall · Out Now",
+      "editorial": null,
+      "links": {
+        "spotify": "https://open.spotify.com/track/33wjojQz7FO97wfPxx8Y2x",
+        "apple": "https://music.apple.com/us/album/two-sumn/6798839130?i=6798839131",
+        "youtube": "https://www.youtube.com/@FinnOminalBeats",
+        "all": "https://distrokid.com/hyperfollow/finnominalbeats/two-sumn"
+      }
+    },
+    {
+      "slug": "holiday",
+      "title": "Holiday",
+      "released": "2026-08-21",
+      "duration": 214,
+      "master": "Holiday.wav",
+      "cover": "holiday-cover-1200.jpg",
+      "genre": "Dancehall",
+      "explicit": true,
+      "blurb": "Dancehall · Out Now",
+      "editorial": null,
+      "links": {
+        "spotify": "https://open.spotify.com/track/3wZCChq06DXoahCZ9eiQ1h",
+        "apple": "https://music.apple.com/us/album/holiday/6802910437?i=6802910438",
+        "youtube": "https://www.youtube.com/@FinnOminalBeats",
+        "all": "https://distrokid.com/hyperfollow/finnominalbeats/holiday"
+      }
+    },
+    {
+      "slug": "all-kind",
+      "title": "All Kind",
+      "released": "2026-08-14",
+      "duration": 235,
+      "master": "All Kind.wav",
+      "cover": "allkind-cover-1200.jpg",
+      "genre": "Dancehall",
+      "explicit": true,
+      "blurb": "Dancehall · Out Now",
+      "editorial": "/all-kind/",
+      "links": {
+        "spotify": "https://open.spotify.com/track/1owB58W4rGURuG51rMT1fA",
+        "apple": "https://music.apple.com/us/album/all-kind/6798149251?i=6798149252",
+        "youtube": "https://www.youtube.com/@FinnOminalBeats",
+        "all": "https://distrokid.com/hyperfollow/finnominalbeats/all-kind"
+      }
+    }
+  ]
+}

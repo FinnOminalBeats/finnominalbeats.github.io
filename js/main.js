@@ -150,14 +150,58 @@
     timer = setInterval(tick, 1000);
   });
 
-  /* ----- singles-strip status auto-flip (pre-save -> out now on release day) ----- */
+  /* ----- singles-strip release-day flip -----
+     The badge is not the only thing that goes stale at midnight. On release day
+     a card that still reads "Coming Fri" above a "Pre-Save" button is telling a
+     ready-to-listen visitor to come back later, which is the single most
+     expensive thing this page can do. So the flip moves the whole card:
+     badge, date line, button label, button target and the artwork's aria-label.
+
+     Authoring contract, per card:
+       .sc-status  data-live-date  ISO date the release goes live (required)
+                   data-soon-label badge text before that date
+       .sc-date    data-live-text / data-soon-text
+       a[...]      data-live-label / data-soon-label
+                   data-live-href  / data-soon-href   (href only swaps if both exist)
+       .sc-art     data-live-aria  / data-soon-aria
+
+     Write the HTML in whichever state is true when you author it; this runs in
+     both directions, so a card is never left half-flipped. ----- */
   document.querySelectorAll(".sc-status[data-live-date]").forEach(function (el) {
     var when = new Date(el.getAttribute("data-live-date")).getTime();
     if (isNaN(when)) return;
     var live = Date.now() >= when;
-    var soon = el.getAttribute("data-soon-label") || el.textContent;
-    el.textContent = live ? "Out Now" : soon;
+
+    var pick = function (node, liveAttr, soonAttr) {
+      var v = node.getAttribute(live ? liveAttr : soonAttr);
+      return v === null ? null : v;
+    };
+
+    el.textContent = live ? "Out Now"
+                          : (el.getAttribute("data-soon-label") || el.textContent);
     el.classList.toggle("is-live", live);
     el.classList.toggle("is-soon", !live);
+
+    var card = el.closest(".single-card");
+    if (!card) return;
+
+    var dateEl = card.querySelector(".sc-date[data-live-text]");
+    if (dateEl) {
+      var dateText = pick(dateEl, "data-live-text", "data-soon-text");
+      if (dateText) dateEl.textContent = dateText;
+    }
+
+    card.querySelectorAll("a[data-live-label]").forEach(function (a) {
+      var label = pick(a, "data-live-label", "data-soon-label");
+      if (label) a.textContent = label;
+      var href = pick(a, "data-live-href", "data-soon-href");
+      if (href) a.setAttribute("href", href);
+    });
+
+    var art = card.querySelector(".sc-art[data-live-aria]");
+    if (art) {
+      var aria = pick(art, "data-live-aria", "data-soon-aria");
+      if (aria) art.setAttribute("aria-label", aria);
+    }
   });
 })();

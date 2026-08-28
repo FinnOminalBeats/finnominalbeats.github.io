@@ -149,7 +149,7 @@
           <a class="btn btn-ghost" href="https://open.spotify.com/track/1owB58W4rGURuG51rMT1fA" target="_blank" rel="noopener">Listen on Spotify</a>
         </div>
         <div class="single-player reveal">
-          <div class="spotify-autoplay" id="all-kind-player" data-uri="spotify:track:1owB58W4rGURuG51rMT1fA" data-height="352"></div>
+          <div class="spotify-autoplay" id="all-kind-player" data-song-id="all-kind" data-song-title="All Kind" data-uri="spotify:track:1owB58W4rGURuG51rMT1fA" data-height="352"></div>
         </div>
         <p class="single-note reveal">Out now — stream it everywhere. &nbsp;Explicit.</p>
       </div>
@@ -246,7 +246,10 @@
   </div>
 </footer>
 
-<script defer src="/js/spotify-autoplay.js?v=1"></script>
+<!-- ---- measurement: config first, then the tracker, then the player ---- -->
+<script src="/js/analytics-config.js?v=1"></script>
+<script src="/js/track.js?v=1"></script>
+<script defer src="/js/spotify-autoplay.js?v=2"></script>
 <script defer src="https://open.spotify.com/embed/iframe-api/v1"></script>
 <script src="/js/main.js?v=friday" defer></script>
 </body>
