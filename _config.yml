@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) build settings — keeps internal files off the public site.
+exclude:
+  - README.md
+  - build-release-pages.py
