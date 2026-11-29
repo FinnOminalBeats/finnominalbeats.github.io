@@ -689,3 +689,15 @@ strong { color: var(--paper); font-weight: 500; }
 @media (max-width: 860px) {
   .singles-strip { grid-template-columns: 1fr; max-width: 420px; margin-left: auto; margin-right: auto; }
 }
+
+/* ---------- touch targets (2026-11-29) ----------
+   Small text links get an invisible 44px-tall hit area; nothing moves visually. */
+.single-more a, .platform-row a, .lane-more a, .footer-links a, .crumb a { position: relative; }
+.single-more a::after, .platform-row a::after, .lane-more a::after, .footer-links a::after, .crumb a::after {
+  content: ""; position: absolute; left: -4px; right: -4px; top: 50%; height: 44px; transform: translateY(-50%);
+}
+.scroll-cue::after { content: ""; position: absolute; inset: -9px; }
+@media (max-width: 700px) {
+  .platform-row, .lane-more { line-height: 44px; }
+  .crumb { line-height: 44px; }
+}
