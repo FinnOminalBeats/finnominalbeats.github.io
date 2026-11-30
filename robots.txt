@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /uncut/
 
 Sitemap: https://finnominal.net/sitemap.xml
