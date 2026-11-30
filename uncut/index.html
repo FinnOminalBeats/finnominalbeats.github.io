@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uncut (18+) — Finn Ominal</title>
+<meta name="description" content="Finn Ominal Uncut: explicit, uncensored versions of the music videos, only on finnominal.net. Adults 18+ only.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="rating" content="adult">
+<link rel="canonical" href="https://finnominal.net/uncut/">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#070604">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=6">
+<link rel="stylesheet" href="/css/age-gate.css?v=1">
+</head>
+<body>
+
+
+<a class="skip-link" href="#uncut">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav scrolled" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="/" aria-label="Finn Ominal — home">
+      <img class="brand-mark" src="/assets/logo-mark-96.png" alt="" width="42" height="42">
+      <img class="brand-word" src="/assets/wordmark-300.webp" alt="Finnominal" width="132" height="113">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/#album">Album</a>
+      <a href="/#music">Music</a>
+      <a href="/#videos">Videos</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-gold btn-sm" href="https://linktr.ee/FinnOminal" target="_blank" rel="noopener">Listen&nbsp;Now</a>
+      <button class="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <nav aria-label="Mobile">
+    <a href="/">Home</a>
+    <a href="/#album">Album</a>
+    <a href="/#music">Music</a>
+    <a href="/#videos">Videos</a>
+    <a href="/#contact">Contact</a>
+    <a class="btn btn-gold" href="https://linktr.ee/FinnOminal" target="_blank" rel="noopener">Listen Now</a>
+  </nav>
+</div>
+
+
+<!-- ============ 18+ AGE GATE ============ -->
+<div class="age-gate" id="age-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-desc" hidden>
+  <div class="gate-card">
+    <div class="gate-ask">
+      <span class="gate-badge" aria-hidden="true">18+</span>
+      <h2 id="gate-title">Adults Only</h2>
+      <p id="gate-desc">Finn Ominal Uncut has explicit, uncensored versions of the music videos, with strong language and adult themes.</p>
+      <p class="gate-q">Are you 18 or older?</p>
+      <div class="gate-actions">
+        <button type="button" class="btn btn-gold" data-age="yes">Yes, I&rsquo;m 18+</button>
+        <button type="button" class="btn btn-ghost" data-age="no">No</button>
+      </div>
+      <p class="gate-fine">By choosing Yes you confirm you are at least 18 and of legal age to view adult content where you live.</p>
+    </div>
+    <div class="gate-no" hidden>
+      <span class="gate-badge" aria-hidden="true">18+</span>
+      <h2>Sorry, Not Yet</h2>
+      <p>This section is for adults only. The rest of the site is all yours.</p>
+      <div class="gate-actions"><a class="btn btn-gold" href="/">Back to Finn Ominal</a></div>
+    </div>
+  </div>
+</div>
+
+<main id="uncut-slot"></main>
+
+<!-- Shown only after "Yes". To add a video, add an entry to the uncut-videos list below:
+     { "title": "...", "label": "Uncut", "note": "...", "src": "https://.../file.mp4", "poster": "/assets/....jpg" }
+     or use "embed": "https://player.vimeo.com/video/..." instead of "src". -->
+<template id="uncut-content">
+  <section class="section uncut-top" id="uncut">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Finn Ominal</a> <span aria-hidden="true">/</span> Uncut</nav>
+      <p class="eyebrow">18+ &nbsp;&middot;&nbsp; Website Exclusive</p>
+      <h1 class="display">Finn Ominal Uncut</h1>
+      <p class="lead">The explicit, uncensored cuts of the music videos &mdash; the versions that don&rsquo;t go to YouTube or the platforms. Only here.</p>
+      <div class="uncut-grid" data-uncut-grid></div>
+      <p class="uncut-note">Uncut videos are for viewers 18 and over. Please don&rsquo;t re-upload or share them elsewhere. &nbsp;<a href="/" data-age-reset>Leave and forget my answer</a></p>
+    </div>
+  </section>
+</template>
+<script type="application/json" id="uncut-videos">[]</script>
+
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <img class="footer-mark" src="/assets/logo-mark-96.png" alt="" width="48" height="48" loading="lazy">
+    <p class="footer-legal">© 2026 Urban MindState · All rights reserved.<br>
+      Finn Ominal is a virtual artist — human-written, AI-assisted, fully disclosed.</p>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/#album">Album</a>
+      <a href="/#music">Music</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/js/age-gate.js?v=1"></script>
+<script src="/js/main.js?v=friday" defer></script>
+</body>
+</html>
