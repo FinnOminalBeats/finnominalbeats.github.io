@@ -39,7 +39,15 @@
 
 <link rel="preload" as="image" href="assets/hero-1920.jpg" media="(min-width: 761px)">
 <link rel="preload" as="image" href="assets/hero-mobile.jpg" media="(max-width: 760px)">
+<script>
+/* splash: decide before first paint so the page never flashes (see js/splash.js) */
+(function(){try{var r=document.referrer,same=r&&r.indexOf(location.origin)===0;
+if(!sessionStorage.getItem('fo_splash_seen')&&!location.hash&&!/[?&]nosplash/.test(location.search)&&!same)
+{document.documentElement.classList.add('splash-pending');
+setTimeout(function(){if(!window.FO_SPLASH)document.documentElement.classList.remove('splash-pending');},4000);}}catch(e){}})();
+</script>
 <link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/splash.css?v=1">
 
 <script type="application/ld+json">
 {
@@ -658,6 +666,7 @@
 <script src="js/track.js?v=1"></script>
 <script defer src="js/spotify-autoplay.js?v=2"></script>
 <script defer src="https://open.spotify.com/embed/iframe-api/v1"></script>
+<script src="js/splash.js?v=1"></script>
 <script src="js/main.js?v=friday2" defer></script>
 </body>
 </html>
