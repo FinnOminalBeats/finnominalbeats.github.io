@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://finnominal.net/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,6 +17,14 @@
     <image:image>
       <image:loc>https://finnominal.net/assets/twosumn-cover-1200.jpg</image:loc>
       <image:title>Two Sumn — single by Finn Ominal, out August 28, 2026</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finnominal.net/assets/gyalinnadidance-cover-1200.jpg</image:loc>
+      <image:title>Gyal Inna Di Dance — single by Finn Ominal, out December 11, 2026</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finnominal.net/assets/bimbamboom-cover-1200.jpg</image:loc>
+      <image:title>Bim Bam Boom — single by Finn Ominal, out December 11, 2026</image:title>
     </image:image>
     <image:image>
       <image:loc>https://finnominal.net/assets/album-cover-1200.jpg</image:loc>

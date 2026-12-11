@@ -15,12 +15,46 @@
     "Any link may be omitted; the button is simply not rendered.",
     "`editorial` links to a story/lyrics page if one exists."
   ],
-
   "artist": "Finn Ominal",
   "handle": "FinnOminalBeats",
   "site": "https://finnominal.net",
-
   "releases": [
+    {
+      "slug": "gyal-inna-di-dance",
+      "title": "Gyal Inna Di Dance",
+      "released": "2026-12-11",
+      "duration": 179,
+      "master": "Gyal Inna Di Dance.wav",
+      "cover": "gyalinnadidance-cover-1200.jpg",
+      "genre": "Dancehall",
+      "explicit": true,
+      "blurb": "Dancehall · Out Now",
+      "editorial": null,
+      "links": {
+        "spotify": "https://open.spotify.com/album/0vEHnYQ5CBJdFxOfxcRYa2",
+        "apple": "https://music.apple.com/us/album/gyal-inna-di-dance-single/6838991081",
+        "youtube": "https://www.youtube.com/@FinnOminalBeats",
+        "all": "https://distrokid.com/hyperfollow/finnominalbeats/gyal-inna-di-dance"
+      }
+    },
+    {
+      "slug": "bim-bam-boom",
+      "title": "Bim Bam Boom",
+      "released": "2026-12-11",
+      "duration": 146,
+      "master": "Bim Bam Boom.wav",
+      "cover": "bimbamboom-cover-1200.jpg",
+      "genre": "Dancehall",
+      "explicit": true,
+      "blurb": "Dancehall · Out Now",
+      "editorial": null,
+      "links": {
+        "spotify": "https://open.spotify.com/album/2OZDNMnsZGvDkal8wNGj9p",
+        "apple": "https://music.apple.com/us/album/bim-bam-boom-single/6840714377",
+        "youtube": "https://www.youtube.com/@FinnOminalBeats",
+        "all": "https://distrokid.com/hyperfollow/finnominalbeats/bim-bam-boom"
+      }
+    },
     {
       "slug": "two-sumn",
       "title": "Two Sumn",
