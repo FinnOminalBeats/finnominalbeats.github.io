@@ -5,6 +5,7 @@
      when the visitor prefers reduced motion or the video can't play.
    - "New" card = the TOP entry of /releases.json, so it updates itself
      whenever a release is added there.
+   - "Album" card = Between War & Peace, Vol. 1: Duality (fixed, links to /duality/).
    - Skipped when: already seen this session, the URL has a #section or
      ?nosplash, or the visitor came from another page of this site.
    - ENTER / Esc / Enter key dismisses. No sound, no auto-redirect.
@@ -75,7 +76,21 @@
     } else {
       poster.classList.add("is-shown");
     }
+    addAlbum();
     loadLatest();
+  }
+
+  function addAlbum() {
+    var card = el("a", { class: "fo-new fo-album", href: "duality/" }, [
+      el("img", { src: "assets/album-cover-640.jpg", alt: "Between War & Peace, Vol. 1: Duality cover" }),
+      el("span", {}, [
+        el("span", { class: "fo-new-k", text: "The debut album" }),
+        el("span", { class: "fo-new-t", text: "Between War & Peace" }),
+        el("span", { class: "fo-new-s", text: "Vol. 1 \u00b7 Duality \u00b7 Out now" })
+      ])
+    ]);
+    card.addEventListener("click", function () { try { sessionStorage.setItem(KEY, "1"); } catch (e) {} });
+    newSlot.appendChild(card);
   }
 
   function loadLatest() {
@@ -93,7 +108,7 @@
           el("span", { class: "fo-new-s", text: (r.blurb || "Out now") + (r.explicit ? " · Explicit" : "") })
         ])
       ]);
-      newSlot.appendChild(card);
+      newSlot.insertBefore(card, newSlot.firstChild);
       listen.textContent = "Listen to " + r.title;
       listen.setAttribute("href", link);
       if (link.charAt(0) !== "#") { listen.setAttribute("target", "_blank"); listen.setAttribute("rel", "noopener"); }
