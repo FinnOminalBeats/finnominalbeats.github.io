@@ -13,7 +13,7 @@
 }
 .estate-hero .eh-title { font-family: var(--font-display); font-size: clamp(20px, 2.4vw, 30px); color: var(--paper); letter-spacing: .04em; }
 .estate-hero .eh-meta { font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold-bright); }
-.estate-rooms { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 16px; }
+.estate-rooms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; }
 .estate-room { margin: 0; border: 1px solid var(--line-soft); border-radius: var(--radius); overflow: hidden; background: #0d0b08; }
 .estate-room img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .6s var(--ease); }
 .estate-room:hover img { transform: scale(1.04); }
