@@ -1,0 +1,47 @@
+/* World section additions: The Estate + The Family (2026-12) */
+.world-block { margin-top: 110px; }
+.world-block .eyebrow { margin-bottom: 10px; }
+.world-block h3.display { font-size: clamp(30px, 4.2vw, 52px); margin: 0 0 18px; }
+.world-block .block-lead { max-width: 720px; color: var(--ash); margin: 0 0 34px; }
+
+.estate-hero { position: relative; margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.estate-hero img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; }
+.estate-hero figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 28px 22px;
+  background: linear-gradient(to top, rgba(7,6,4,.92), rgba(7,6,4,0));
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px;
+}
+.estate-hero .eh-title { font-family: var(--font-display); font-size: clamp(20px, 2.4vw, 30px); color: var(--paper); letter-spacing: .04em; }
+.estate-hero .eh-meta { font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold-bright); }
+.estate-rooms { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 16px; }
+.estate-room { margin: 0; border: 1px solid var(--line-soft); border-radius: var(--radius); overflow: hidden; background: #0d0b08; }
+.estate-room img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .6s var(--ease); }
+.estate-room:hover img { transform: scale(1.04); }
+.estate-room figcaption { padding: 10px 14px 12px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--ash); }
+.estate-note { margin: 22px 0 0; font-size: 14px; color: var(--ash); }
+.estate-note strong { color: var(--gold-bright); font-weight: 500; }
+
+.family-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.artist-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #0d0b08; }
+.artist-card .ac-photo { position: relative; }
+.artist-card .ac-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.artist-card .ac-status {
+  position: absolute; top: 14px; left: 14px; padding: 6px 12px; border-radius: 999px;
+  font-size: 11px; letter-spacing: .22em; text-transform: uppercase;
+  background: rgba(7,6,4,.78); border: 1px solid var(--line); color: var(--gold-bright);
+}
+.artist-card .ac-status.is-soon { color: var(--ash); }
+.artist-card .ac-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.artist-card .ac-name { margin: 0; font-family: var(--font-display); font-size: 24px; color: var(--paper); letter-spacing: .04em; }
+.artist-card .ac-genre { margin: 0; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+.artist-card .ac-line { margin: 4px 0 0; font-style: italic; color: var(--ash); }
+.artist-card .ac-credit { margin: 0; font-size: 13px; color: var(--ash); }
+.artist-card .ac-credit strong { color: var(--paper); font-weight: 500; }
+.artist-card .btn { margin-top: auto; align-self: flex-start; }
+.artist-card .ac-body .btn { margin-top: 14px; }
+
+@media (max-width: 900px) {
+  .estate-rooms { grid-template-columns: 1fr 1fr; }
+  .family-grid { grid-template-columns: 1fr; max-width: 460px; }
+  .world-block { margin-top: 80px; }
+}
