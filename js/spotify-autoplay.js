@@ -25,6 +25,11 @@
       { uri: uri, width: "100%", height: height },
       function (ctrl) {
         controller = ctrl;
+        // name the player for screen readers (Spotify's frame has no title)
+        try {
+          var fr = ctrl.iframeElement || document.querySelector('iframe[src*="open.spotify.com/embed/track"]');
+          if (fr && !fr.title) fr.title = (el.getAttribute("data-song-title") || "Finn Ominal") + " — Spotify player";
+        } catch (err) {}
         ctrl.addListener("playback_update", function (e) {
           isPaused = e.data.isPaused;
           if (!isPaused) everPlayed = true;
