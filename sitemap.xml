@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://finnominal.net/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -25,6 +25,22 @@
     <image:image>
       <image:loc>https://finnominal.net/assets/bimbamboom-cover-1200.jpg</image:loc>
       <image:title>Bim Bam Boom — single by Finn Ominal, out December 11, 2026</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finnominal.net/assets/tipjar-cover-1200.jpg</image:loc>
+      <image:title>Tip Jar — single by Finn Ominal, out December 12, 2026</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finnominal.net/assets/dripdrip-title-1200.jpg</image:loc>
+      <image:title>Drip Drip — single by Finn Ominal, out December 12, 2026</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finnominal.net/assets/wigglewiggle-title-1200.jpg</image:loc>
+      <image:title>Wiggle Wiggle — single by Finn Ominal, out December 12, 2026</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finnominal.net/assets/nuhnice-cover-1200.jpg</image:loc>
+      <image:title>Nuh Nice — single by Finn Ominal, out December 18, 2026</image:title>
     </image:image>
     <image:image>
       <image:loc>https://finnominal.net/assets/album-cover-1200.jpg</image:loc>

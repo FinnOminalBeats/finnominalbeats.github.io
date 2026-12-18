@@ -20,6 +20,77 @@
   "site": "https://finnominal.net",
   "releases": [
     {
+      "slug": "nuh-nice",
+      "title": "Nuh Nice",
+      "released": "2026-12-18",
+      "duration": 200,
+      "master": "Nuh Nice.wav",
+      "cover": "nuhnice-cover-1200.jpg",
+      "genre": "Dancehall",
+      "explicit": true,
+      "blurb": "Dancehall · Out Now",
+      "editorial": null,
+      "links": {
+        "spotify": "https://open.spotify.com/album/2hibk9jFKokE8B5D6OmeoB",
+        "youtube": "https://www.youtube.com/@FinnOminalBeats",
+        "all": "https://distrokid.com/hyperfollow/finnominalbeats/nuh-nice"
+      }
+    },
+    {
+      "slug": "tip-jar",
+      "title": "Tip Jar",
+      "released": "2026-12-12",
+      "duration": 181,
+      "master": "Tip Jar.wav",
+      "cover": "tipjar-cover-1200.jpg",
+      "genre": "Dancehall",
+      "explicit": true,
+      "blurb": "Dancehall · Out Now",
+      "editorial": null,
+      "links": {
+        "spotify": "https://open.spotify.com/album/0LUifIehmxW0hayiw7P8qE",
+        "apple": "https://music.apple.com/us/album/tip-jar-single/6842989740",
+        "youtube": "https://www.youtube.com/@FinnOminalBeats",
+        "all": "https://distrokid.com/hyperfollow/finnominalbeats/tip-jar"
+      }
+    },
+    {
+      "slug": "drip-drip",
+      "title": "Drip Drip",
+      "released": "2026-12-12",
+      "duration": 155,
+      "master": "Drip Drip.wav",
+      "cover": "dripdrip-title-1200.jpg",
+      "genre": "Dancehall",
+      "explicit": true,
+      "blurb": "Dancehall · Out Now",
+      "editorial": null,
+      "links": {
+        "spotify": "https://open.spotify.com/album/1MndGHsjlFBg6dRBJgcMNC",
+        "apple": "https://music.apple.com/us/album/drip-drip-single/6842441536",
+        "youtube": "https://www.youtube.com/@FinnOminalBeats",
+        "all": "https://distrokid.com/hyperfollow/finnominalbeats/drip-drip"
+      }
+    },
+    {
+      "slug": "wiggle-wiggle",
+      "title": "Wiggle Wiggle",
+      "released": "2026-12-12",
+      "duration": 152,
+      "master": "Wiggle Wiggle.wav",
+      "cover": "wigglewiggle-title-1200.jpg",
+      "genre": "Dancehall",
+      "explicit": true,
+      "blurb": "Dancehall · Out Now",
+      "editorial": null,
+      "links": {
+        "spotify": "https://open.spotify.com/album/5kaJi3v23MOdWaYzOC0XZT",
+        "apple": "https://music.apple.com/us/album/wiggle-wiggle-single/6842419566",
+        "youtube": "https://www.youtube.com/@FinnOminalBeats",
+        "all": "https://distrokid.com/hyperfollow/finnominalbeats/wiggle-wiggle"
+      }
+    },
+    {
       "slug": "gyal-inna-di-dance",
       "title": "Gyal Inna Di Dance",
       "released": "2026-12-11",
