@@ -119,8 +119,9 @@ PAGE = """<!DOCTYPE html>
 <meta name="description" content="{title} by {artist} — press play and hear the full track right here, then find it on Spotify, Apple Music and YouTube.">
 
 <!-- Paid-traffic landing page. It must never compete in search with the
-     editorial page for this song. -->
-<meta name="robots" content="noindex, follow">
+     editorial page for this song, so it is noindex whenever one exists (and
+     on /latest/). A song with no editorial page is indexable here. -->
+<meta name="robots" content="{robots}">
 <link rel="canonical" href="{canonical}">
 <meta name="theme-color" content="#070604">
 
@@ -263,7 +264,7 @@ def build_covers(rel):
 
 # ----------------------------------------------------------------- page build
 
-def write_page(rel, nxt, path, page_url, canonical, cfg):
+def write_page(rel, nxt, path, page_url, canonical, cfg, indexable=False):
     editorial = ""
     if rel.get("editorial"):
         editorial = ('      <a href="%s">Story &amp; lyrics for %s &rarr;</a><br>\n'
@@ -290,6 +291,7 @@ def write_page(rel, nxt, path, page_url, canonical, cfg):
         editorial     = editorial,
         page_url      = page_url,
         canonical     = canonical,
+        robots        = "index, follow, max-image-preview:large" if indexable else "noindex, follow",
     )
 
     if CHECK:
@@ -335,7 +337,7 @@ def main():
                    page_url  = "%s/listen/%s/" % (cfg["site"], r["slug"]),
                    canonical = r.get("editorial") and (cfg["site"] + r["editorial"])
                                or "%s/listen/%s/" % (cfg["site"], r["slug"]),
-                   cfg=cfg)
+                   cfg=cfg, indexable=not r.get("editorial"))
 
     newest = rels[0]
     write_page(newest, rels[1] if len(rels) > 1 else newest,

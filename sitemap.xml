@@ -31,11 +31,11 @@
       <image:title>Tip Jar — single by Finn Ominal, out December 12, 2026</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://finnominal.net/assets/dripdrip-title-1200.jpg</image:loc>
+      <image:loc>https://finnominal.net/assets/dripdrip-cover-1200.jpg</image:loc>
       <image:title>Drip Drip — single by Finn Ominal, out December 12, 2026</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://finnominal.net/assets/wigglewiggle-title-1200.jpg</image:loc>
+      <image:loc>https://finnominal.net/assets/wigglewiggle-cover-1200.jpg</image:loc>
       <image:title>Wiggle Wiggle — single by Finn Ominal, out December 12, 2026</image:title>
     </image:image>
     <image:image>
@@ -86,5 +86,41 @@
       <image:loc>https://finnominal.net/assets/album-cover-1200.jpg</image:loc>
       <image:title>Between War &amp; Peace, Vol. 1: Duality — album by Finn Ominal</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://finnominal.net/listen/nuh-nice/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://finnominal.net/listen/tip-jar/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://finnominal.net/listen/drip-drip/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://finnominal.net/listen/wiggle-wiggle/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://finnominal.net/listen/gyal-inna-di-dance/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://finnominal.net/listen/bim-bam-boom/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
